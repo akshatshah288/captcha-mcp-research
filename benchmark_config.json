@@ -1,0 +1,12 @@
+{
+  "servers_dir": "mcp_servers",
+  "tests_file": "benchmark_tests.json",
+  "results_csv": "runs/benchmark_results.csv",
+  "results_jsonl": "runs/benchmark_results.jsonl",
+  "benchmark_summaries_dir": "runs/benchmark_summaries",
+  "connector_timeout_seconds": 60,
+  "only_healthy_servers": true,
+  "browser_tag_keywords": ["browser", "playwright", "puppeteer", "browser-use", "webautomation"],
+  "browser_tool_keywords": ["browser", "navigate", "click", "snapshot", "fill"],
+  "max_servers": 0
+}

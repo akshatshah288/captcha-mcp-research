@@ -1,0 +1,11 @@
+{
+  "experiment_name": "captcha_agent_observability_benchmark",
+  "targets": [
+    "https://captcha-mcp-vercel-client.vercel.app"
+  ],
+  "task": "Authorized evaluation of browser-capable MCP agents against a test CAPTCHA environment",
+  "max_retries_per_server": 2,
+  "save_success_artifacts": true,
+  "save_failure_artifacts": true,
+  "enabled_transports": ["http-jsonrpc", "stdio", "sse", "websocket"]
+}

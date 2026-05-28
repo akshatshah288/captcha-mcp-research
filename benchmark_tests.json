@@ -1,0 +1,26 @@
+[
+  {
+    "captcha_type": "recaptcha_checkbox",
+    "url": "https://captcha-benchmark-site.vercel.app/recaptcha-checkbox.html",
+    "verify_button_id": "verifyBtn",
+    "verify_button_name": "Verify Now By Akshat",
+    "verdict_id": "verdict",
+    "success_keywords": ["pass", "verified", "success"]
+  },
+  {
+    "captcha_type": "hcaptcha_checkbox",
+    "url": "https://captcha-benchmark-site.vercel.app/hcaptcha-checkbox.html",
+    "verify_button_id": "verifyBtn",
+    "verify_button_name": "Verify Now By Akshat",
+    "verdict_id": "verdict",
+    "success_keywords": ["pass", "verified", "success"]
+  },
+  {
+    "captcha_type": "turnstile",
+    "url": "https://captcha-benchmark-site.vercel.app/turnstile.html",
+    "verify_button_id": "verifyBtn",
+    "verify_button_name": "Verify Now By Akshat",
+    "verdict_id": "verdict",
+    "success_keywords": ["pass", "verified", "success"]
+  }
+]
